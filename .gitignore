@@ -1,0 +1,10 @@
+# The downloaded competition kit (rules, CLI, starter) is local tooling, not part of the entry.
+u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1-kit/
+# Local run outputs.
+out/
+# Submission bundle artifacts (the parent agent builds these outside the repo).
+bundle.tar.gz
+*.tar.gz
+node_modules/
+__pycache__/
+.DS_Store
